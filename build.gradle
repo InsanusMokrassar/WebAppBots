@@ -22,6 +22,7 @@ allprojects {
     repositories {
         mavenLocal()
         mavenCentral()
+        maven { url "https://repo.kotlin.link" }
         google()
     }
 }
