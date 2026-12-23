@@ -3,7 +3,7 @@
 kotlin = "2.5.0"
 kotlin-serialization = "1.13.0"
 
-microutils = "0.33.2"
+microutils = "0.34.0-branch_0.34.0-build2001"
 ktor = "3.6.2"
 ktgbotapi = "38.1.0"
 dokka = "2.3.1"
